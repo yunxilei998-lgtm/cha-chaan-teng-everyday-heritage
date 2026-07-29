@@ -432,6 +432,67 @@ a:focus-visible {
   margin: 0;
 }
 
+.exhibition-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.exhibition-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--paper-light);
+}
+
+.exhibition-figure figcaption {
+  display: grid;
+  gap: 0.55rem;
+  padding: 1rem 0 0;
+  border-top: 0.24rem solid var(--oxblood);
+}
+
+.exhibition-figure figcaption span {
+  color: var(--oxblood);
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.exhibition-figure figcaption p,
+.exhibition-figure figcaption small {
+  margin: 0;
+}
+
+.exhibition-figure figcaption p {
+  color: var(--green);
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.42;
+}
+
+.exhibition-figure figcaption small {
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.5;
+}
+
+.exhibition-figure figcaption a {
+  color: var(--oxblood);
+}
+
+.about-visual {
+  grid-column: 2 / -1;
+  margin-top: 1rem;
+}
+
+.about-visual .exhibition-image {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 56%;
+}
+
 .research-question {
   grid-column: 2 / -1;
   display: grid;
@@ -530,6 +591,7 @@ a:focus-visible {
 }
 
 .material-ledger,
+.object-gallery,
 .scope-note {
   grid-column: 2 / -1;
 }
@@ -577,6 +639,26 @@ a:focus-visible {
   margin: 0;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+.object-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.2rem, 2.5vw, 2.4rem);
+  margin-top: 2.5rem;
+}
+
+.object-image {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.object-image-cup {
+  object-position: center 66%;
+}
+
+.object-image-menu {
+  object-position: center 38%;
 }
 
 .scope-note {
@@ -643,6 +725,34 @@ a:focus-visible {
   margin: 0;
   color: #dbe3dc;
   font-size: 0.9rem;
+}
+
+.space-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 3vw, 3rem);
+  padding-bottom: clamp(5rem, 9vw, 8rem);
+}
+
+.space-image {
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.dark-section .exhibition-figure figcaption {
+  border-top-color: var(--mint);
+}
+
+.dark-section .exhibition-figure figcaption span {
+  color: var(--mint);
+}
+
+.dark-section .exhibition-figure figcaption p {
+  color: var(--paper-light);
+}
+
+.dark-section .exhibition-figure figcaption small {
+  color: #c9d4ce;
 }
 
 .memory-layout {
@@ -1188,6 +1298,7 @@ a:focus-visible {
 
   .prose-grid,
   .project-rationale,
+  .about-visual,
   .section-intro,
   .memory-layout,
   .theme-findings,
@@ -1198,6 +1309,7 @@ a:focus-visible {
 
   .research-question,
   .material-ledger,
+  .object-gallery,
   .scope-note,
   .ethics-grid,
   .sustainability-note {
@@ -1206,7 +1318,9 @@ a:focus-visible {
 
   .prose-grid,
   .material-ledger,
+  .object-gallery,
   .dark-grid,
+  .space-gallery,
   .memory-layout,
   .wide-heading,
   .closing-grid {
@@ -1291,6 +1405,8 @@ a:focus-visible {
 
   .lens-grid,
   .project-rationale,
+  .object-gallery,
+  .space-gallery,
   .ethics-grid,
   .reflection-ledger,
   .cross-case-summary,

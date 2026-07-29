@@ -16,6 +16,14 @@ test("exports a complete GitHub Pages document", async () => {
   assert.match(html, /Place \/ Why Sheffield/i);
   assert.match(html, /The wider project combines literature, interviews, observation and website-making/i);
   assert.match(html, /long-term archiving/i);
+  assert.equal((html.match(/<img\b/gi) ?? []).length, 6);
+  assert.match(html, /Photograph by Yunxi Lei, 2026/i);
+  assert.match(html, /customers removed for privacy/i);
+  assert.match(html, /anonymised for publication/i);
+  assert.match(html, /Photograph by Kansir/i);
+  assert.match(html, /creativecommons\.org\/licenses\/by\/2\.0/i);
+  assert.match(html, /commons\.wikimedia\.org\/wiki\/File:Cha_Chaan_Teng\.jpg/i);
+  assert.doesNotMatch(html, /<img[^>]+src="https?:/i);
   assert.match(html, /Daily interaction creates a bond between customers and staff/i);
   assert.match(html, /A heritage project can provide more context/i);
   assert.match(html, /Two anonymised semi-structured interviews/i);

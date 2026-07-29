@@ -1,3 +1,11 @@
+import Image from "next/image";
+import foodImage from "../public/images/french-toast-milk-tea.webp";
+import interiorBoothsImage from "../public/images/interior-booths.webp";
+import interiorColourImage from "../public/images/interior-colour-signage.webp";
+import interiorLayoutImage from "../public/images/interior-layout.webp";
+import menuImage from "../public/images/menu-structure.webp";
+import milkTeaImage from "../public/images/milk-tea.webp";
+
 const navigation = [
   ["About", "#about"],
   ["Food & Objects", "#food-objects"],
@@ -298,6 +306,22 @@ export default function Home() {
               </p>
             </article>
           </div>
+          <figure className="exhibition-figure about-visual">
+            <Image
+              className="exhibition-image"
+              src={interiorColourImage}
+              alt="An empty dining area with green booth seating, tiled columns and illuminated Cantonese decorative signs"
+              sizes="(max-width: 896px) 100vw, 65vw"
+            />
+            <figcaption>
+              <span>Spatial record · A01</span>
+              <p>
+                Colour, booth seating, tiled surfaces and illuminated script
+                turn interior design into a cultural reference.
+              </p>
+              <small>Photograph by Yunxi Lei, 2026.</small>
+            </figcaption>
+          </figure>
           <blockquote className="research-question">
             <span>Research question</span>
             <p>Can a Digital Site Help Preserve and Promote Everyday Heritage?</p>
@@ -350,6 +374,78 @@ export default function Home() {
               </article>
             ))}
           </div>
+          <div className="object-gallery" aria-label="Food and object photographs">
+            <figure className="exhibition-figure">
+              <Image
+                className="exhibition-image object-image object-image-cup"
+                src={milkTeaImage}
+                alt="Hong Kong-style milk tea in a ceramic cup with a saucer and metal spoon"
+                sizes="(max-width: 640px) 100vw, (max-width: 896px) 50vw, 22vw"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>Object record · M01</span>
+                <p>
+                  A cup, saucer and spoon place a familiar drink within a
+                  repeated service routine.
+                </p>
+                <small>Photograph by Yunxi Lei, 2026.</small>
+              </figcaption>
+            </figure>
+            <figure className="exhibition-figure">
+              <Image
+                className="exhibition-image object-image object-image-menu"
+                src={menuImage}
+                alt="An anonymised bilingual menu whose item names and prices have been deliberately blurred"
+                sizes="(max-width: 640px) 100vw, (max-width: 896px) 50vw, 22vw"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>Document record · M02</span>
+                <p>
+                  The bilingual structure remains visible, while item details
+                  and prices are obscured to protect the participating venue.
+                </p>
+                <small>Photograph by Yunxi Lei, 2026; anonymised for publication.</small>
+              </figcaption>
+            </figure>
+            <figure className="exhibition-figure">
+              <Image
+                className="exhibition-image object-image"
+                src={foodImage}
+                alt="Hong Kong-style French toast with butter beside a cup of milk tea"
+                sizes="(max-width: 640px) 100vw, (max-width: 896px) 50vw, 22vw"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>Food record · M03</span>
+                <p>
+                  French toast and milk tea show how familiar ingredients and
+                  hybrid forms meet in everyday cha chaan teng food.
+                </p>
+                <small>
+                  Photograph by Kansir,{" "}
+                  <a
+                    href="https://creativecommons.org/licenses/by/2.0/"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    CC BY 2.0
+                  </a>
+                  , via{" "}
+                  <a
+                    href="https://commons.wikimedia.org/wiki/File:Cha_Chaan_Teng.jpg"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Wikimedia Commons
+                  </a>
+                  . Cropped and compressed. Not connected to a participating
+                  Sheffield venue.
+                </small>
+              </figcaption>
+            </figure>
+          </div>
           <p className="scope-note">
             <strong>Scope note:</strong> these are cultural reading categories,
             not records of a named business or claims attributed to an
@@ -401,6 +497,44 @@ export default function Home() {
                 </p>
               </article>
             </div>
+          </div>
+          <div className="section-shell space-gallery" aria-label="Interior photographs">
+            <figure className="exhibition-figure">
+              <Image
+                className="exhibition-image space-image"
+                src={interiorLayoutImage}
+                alt="An empty dining room with closely arranged booths, tables, chairs and place settings"
+                sizes="(max-width: 896px) 100vw, 46vw"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>Spatial record · S01</span>
+                <p>
+                  Closely arranged tables and booths show how circulation,
+                  service and shared use are organised through space.
+                </p>
+                <small>Photograph by Yunxi Lei, 2026.</small>
+              </figcaption>
+            </figure>
+            <figure className="exhibition-figure">
+              <Image
+                className="exhibition-image space-image"
+                src={interiorBoothsImage}
+                alt="An empty dining area with green and orange booth seating, wall art and ceiling fans"
+                sizes="(max-width: 896px) 100vw, 46vw"
+                loading="lazy"
+              />
+              <figcaption>
+                <span>Spatial record · S02</span>
+                <p>
+                  Seating colour, wall imagery and repeated place settings
+                  create atmosphere without showing customers.
+                </p>
+                <small>
+                  Photograph by Yunxi Lei, 2026; customers removed for privacy.
+                </small>
+              </figcaption>
+            </figure>
           </div>
         </section>
 
