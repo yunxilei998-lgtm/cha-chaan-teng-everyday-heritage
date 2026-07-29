@@ -9,7 +9,16 @@ test("exports a complete GitHub Pages document", async () => {
 
   assert.match(html, /<title>Cha Chaan Teng: Everyday Heritage<\/title>/i);
   assert.match(html, /id="references"/);
-  assert.match(html, /Work in progress/i);
+  assert.doesNotMatch(html, /Work in progress/i);
+  assert.match(html, /Everyday belonging, memory and social relationships/i);
+  assert.match(html, /Local adaptation as cultural translation/i);
+  assert.match(html, /Daily interaction creates a bond between customers and staff/i);
+  assert.match(html, /A heritage project can provide more context/i);
+  assert.match(html, /Two anonymised semi-structured interviews/i);
+  assert.match(html, /Yunxi Lei/);
+  assert.match(html, /University College Cork/);
+  assert.match(html, /Orla Murphy/);
+  assert.doesNotMatch(html, /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/u);
   assert.match(html, /García-Santiago/);
   assert.match(html, /10\.1075\/ll\.25031\.sew/);
   assert.match(html, /10\.1108\/DLP-11-2017-0043/);

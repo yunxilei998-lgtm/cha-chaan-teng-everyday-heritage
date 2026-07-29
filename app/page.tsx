@@ -59,6 +59,68 @@ const materialRecords = [
   },
 ] as const;
 
+const interviewThemes = [
+  {
+    number: "01",
+    title: "Everyday belonging, memory and social relationships",
+    text: "The heritage value of a cha chaan teng comes not only from its menu, but also from repeated everyday contact. Relationships among regular customers, staff, families and friends turn the restaurant into a space of familiarity, memory and community.",
+    quotes: [
+      {
+        code: "C01",
+        participant: "P01",
+        text: "Daily interaction creates a bond between customers and staff. That relationship is intangible, but it is an important part of cha chaan teng culture.",
+      },
+      {
+        code: "C07",
+        participant: "P02",
+        text: "For me, cha chaan teng culture represents home and everyday life. Growing up, visiting a cha chaan teng was very ordinary.",
+      },
+    ],
+  },
+  {
+    number: "02",
+    title: "Authenticity through food, skills and tacit knowledge",
+    text: "Authenticity is carried through classic dishes, Hong Kong-style drinks, production methods, language and atmosphere. Some knowledge can be written down, while other knowledge depends on experience, repetition and embodied practice.",
+    quotes: [
+      {
+        code: "C02",
+        participant: "P01",
+        text: "The production knowledge should be preserved because it is an important part of Hong Kong’s intangible heritage.",
+      },
+    ],
+  },
+  {
+    number: "03",
+    title: "Local adaptation as cultural translation",
+    text: "Operating in Britain requires restaurants to reduce unfamiliarity through service choices, taste adjustments and clearer English explanations. Both participants described this as a way of helping people enter the culture while retaining classic dishes and a recognisable Hong Kong identity.",
+    quotes: [],
+  },
+  {
+    number: "04",
+    title: "Commercial sustainability and cultural responsibility",
+    text: "A cha chaan teng must remain financially viable if its cultural space is to continue. At the same time, decisions about menus, service and presentation shape how culture is represented. Commercial success and cultural responsibility therefore coexist in continuing tension.",
+    quotes: [
+      {
+        code: "C10",
+        participant: "P02",
+        text: "We try to balance commercial success with staying true to our cultural roots.",
+      },
+    ],
+  },
+  {
+    number: "05",
+    title: "Contextual and ethical digital preservation",
+    text: "Social platforms can promote attractive food and practical information, but they rarely preserve history, production knowledge or everyday relationships. A heritage website can add context and interpretation, provided that privacy, consent, accuracy, attribution and future updates remain central.",
+    quotes: [
+      {
+        code: "C11",
+        participant: "P02",
+        text: "A heritage project can provide more context and help people understand the stories behind the food.",
+      },
+    ],
+  },
+] as const;
+
 export default function Home() {
   return (
     <div id="top" className="site-frame">
@@ -69,8 +131,8 @@ export default function Home() {
       <header className="site-header">
         <div className="header-inner">
           <a className="brand" href="#top" aria-label="Everyday Heritage home">
-            <span className="brand-mark" lang="zh-Hant" aria-hidden="true">
-              茶餐廳
+            <span className="brand-mark" aria-hidden="true">
+              CCT
             </span>
             <span className="brand-copy">
               <strong>Everyday Heritage</strong>
@@ -105,7 +167,7 @@ export default function Home() {
           </aside>
 
           <div className="hero-copy">
-            <p className="eyebrow">MA Digital Humanities Project</p>
+            <p className="eyebrow">MA Digital Arts &amp; Humanities Project</p>
             <h1 id="hero-title">
               Cha Chaan Teng:
               <em>Everyday Heritage</em>
@@ -120,12 +182,6 @@ export default function Home() {
               project studies anonymous Sheffield contexts while asking what a
               website can preserve—and what must remain beyond the screen.
             </p>
-            <p className="prototype-status">
-              <strong>Work in progress</strong>
-              Public research prototype. Interview findings and approved
-              anonymised extracts will be added after analysis and ethical
-              review.
-            </p>
             <a className="text-link" href="#about">
               Explore the exhibition <span aria-hidden="true">↓</span>
             </a>
@@ -136,8 +192,8 @@ export default function Home() {
               <span>Catalogue record</span>
               <span>CCT / 01</span>
             </div>
-            <p className="record-chinese" lang="zh-Hant">
-              茶餐廳
+            <p className="record-term">
+              Cha chaan teng
             </p>
             <div className="record-definition">
               <small>Cha chaan teng</small>
@@ -319,27 +375,70 @@ export default function Home() {
           <div className="memory-layout">
             <div>
               <p className="large-copy">
-                People may remember a cha chaan teng through a taste, a repeated
-                order, a voice, a feeling of speed, or the comfort of knowing
-                how the place works.
+                Across both interviews, cha chaan teng culture emerged as a
+                living form of everyday heritage.
               </p>
               <p>
-                These memories connect private experience to wider histories of
-                migration, labour, adaptation and belonging. A digital
-                exhibition can make such connections visible, but it must not
-                expose the people who shared them.
+                Food and drink provide an entry point, but cultural meaning is
+                also carried by production skills, language, service,
+                relationships, adaptation and the practical work of keeping a
+                cultural space open.
               </p>
             </div>
             <aside className="transcript-boundary">
-              <span>Research boundary · 04/A</span>
-              <h3>No testimony has been invented for this prototype.</h3>
+              <span>Interview record · 04/A</span>
+              <h3>Two anonymised interviews, one cross-case reading.</h3>
               <p>
-                Any future participant excerpt should be used only with
-                informed consent, carefully anonymised and reviewed for indirect
-                identifiers. Curatorial interpretation must remain clearly
-                separate from a person’s own words.
+                The findings draw on two anonymised semi-structured interviews.
+                Participants are identified only as P01 and P02. The selected
+                English extracts were reviewed for direct and indirect
+                identifiers before publication.
               </p>
             </aside>
+          </div>
+
+          <div className="theme-findings" aria-label="Five interview themes">
+            {interviewThemes.map((theme) => (
+              <article className="theme-record" key={theme.number}>
+                <span className="theme-number">Theme {theme.number}</span>
+                <div className="theme-body">
+                  <h3>{theme.title}</h3>
+                  <p className="theme-description">{theme.text}</p>
+                  {theme.quotes.length > 0 && (
+                    <div className="theme-quotes">
+                      {theme.quotes.map((quote) => (
+                        <blockquote className="finding-quote" key={quote.code}>
+                          <p>“{quote.text}”</p>
+                          <cite>
+                            <span>{quote.code}</span> · {quote.participant}
+                          </cite>
+                        </blockquote>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="cross-case-summary">
+            <article>
+              <span>Strongest shared finding</span>
+              <p>
+                No single dish carries the culture by itself. Food, skills,
+                space, language and social relationships work together, which
+                means promotional images alone cannot preserve everyday
+                heritage.
+              </p>
+            </article>
+            <article>
+              <span>Key difference</span>
+              <p>
+                P01 described culture through front-line relationships, rhythm
+                and practical knowledge. P02 focused more on business choices,
+                records and the need to explain culture in context.
+              </p>
+            </article>
           </div>
         </section>
 
@@ -419,7 +518,27 @@ export default function Home() {
           </div>
           <div className="ethics-grid">
             <article>
-              <span>01 / Anonymity</span>
+              <span>01 / Method</span>
+              <h3>Two anonymised interviews</h3>
+              <p>
+                The findings draw on two anonymised semi-structured interviews.
+                The edited English transcripts removed filler, repetition and
+                identifiable information before analysis.
+              </p>
+            </article>
+            <article>
+              <span>02 / Thematic analysis</span>
+              <h3>Compare meaning across cases</h3>
+              <p>
+                The transcripts were coded by question and meaning unit.
+                Repeated ideas were combined, while differences were retained.
+                Five themes were selected for recurrence, relevance and
+                explanatory contrast. Two interviews do not establish
+                theoretical saturation.
+              </p>
+            </article>
+            <article>
+              <span>03 / Anonymity</span>
               <h3>Protect participants and places</h3>
               <p>
                 The site does not publish shop names, addresses, logos,
@@ -428,16 +547,16 @@ export default function Home() {
               </p>
             </article>
             <article>
-              <span>02 / Data minimisation</span>
-              <h3>Collect only what the project needs</h3>
+              <span>04 / Consent</span>
+              <h3>Keep participation understandable</h3>
               <p>
-                Research material should be selected for a clear purpose,
-                stored carefully and removed when it is no longer required.
-                Public display is not the default.
+                Participants consented to the publication of selected,
+                anonymised extracts. The public labels P01 and P02 avoid adding
+                roles or identities beyond the agreed research record.
               </p>
             </article>
             <article>
-              <span>03 / Representation</span>
+              <span>05 / Representation</span>
               <h3>Avoid a single, frozen story</h3>
               <p>
                 Cha chaan teng culture is varied and changing. The exhibition
@@ -446,12 +565,12 @@ export default function Home() {
               </p>
             </article>
             <article>
-              <span>04 / Consent</span>
-              <h3>Keep participation understandable</h3>
+              <span>06 / Data minimisation</span>
+              <h3>Collect only what the project needs</h3>
               <p>
-                People should know how their material may be used, what will be
-                public, and how to raise concerns. Anonymisation does not
-                replace informed consent.
+                Research material should be selected for a clear purpose,
+                stored carefully and removed when it is no longer required.
+                Public display is not the default.
               </p>
             </article>
           </div>
@@ -628,12 +747,40 @@ export default function Home() {
       </main>
 
       <footer className="site-footer">
-        <div className="section-shell footer-grid">
-          <p>
-            <strong>Cha Chaan Teng: Everyday Heritage</strong>
-            <span>MA Digital Humanities digital outcome · 2026</span>
-          </p>
-          <p>
+        <div className="section-shell project-information">
+          <div className="project-heading">
+            <p className="eyebrow">Project information</p>
+            <h2>Cha Chaan Teng: Everyday Heritage</h2>
+          </div>
+          <dl className="project-meta">
+            <div>
+              <dt>Researcher</dt>
+              <dd>Yunxi Lei</dd>
+            </div>
+            <div>
+              <dt>Programme</dt>
+              <dd>MA Digital Arts &amp; Humanities</dd>
+            </div>
+            <div>
+              <dt>Institution</dt>
+              <dd>University College Cork</dd>
+            </div>
+            <div>
+              <dt>Supervisor</dt>
+              <dd>Orla Murphy</dd>
+            </div>
+            <div>
+              <dt>Project year</dt>
+              <dd>2026</dd>
+            </div>
+            <div>
+              <dt>Dissertation</dt>
+              <dd>
+                Can a Digital Site Help Preserve and Promote Everyday Heritage?
+              </dd>
+            </div>
+          </dl>
+          <p className="footer-ethics">
             An anonymous, non-commercial research exhibition. No participating
             venue or individual is identified.
           </p>
