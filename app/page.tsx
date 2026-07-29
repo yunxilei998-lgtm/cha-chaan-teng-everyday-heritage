@@ -198,9 +198,8 @@ export default function Home() {
             <div className="record-definition">
               <small>Cha chaan teng</small>
               <p>
-                A Cantonese term commonly translated as “tea restaurant”,
-                referring to Hong Kong-style cafés shaped by hybrid food,
-                efficient service and the rhythms of everyday life.
+                The Cantonese name for Hong Kong-style cafés shaped by hybrid
+                food, efficient service and the rhythms of everyday life.
               </p>
             </div>
             <dl className="record-meta">

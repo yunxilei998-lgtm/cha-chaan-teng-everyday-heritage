@@ -18,6 +18,7 @@ test("exports a complete GitHub Pages document", async () => {
   assert.match(html, /Yunxi Lei/);
   assert.match(html, /University College Cork/);
   assert.match(html, /Orla Murphy/);
+  assert.doesNotMatch(html, /tea restaurant/i);
   assert.doesNotMatch(html, /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/u);
   assert.match(html, /García-Santiago/);
   assert.match(html, /10\.1075\/ll\.25031\.sew/);
