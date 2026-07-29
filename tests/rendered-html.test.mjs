@@ -12,6 +12,10 @@ test("exports a complete GitHub Pages document", async () => {
   assert.doesNotMatch(html, /Work in progress/i);
   assert.match(html, /Everyday belonging, memory and social relationships/i);
   assert.match(html, /Local adaptation as cultural translation/i);
+  assert.match(html, /Case \/ Why cha chaan teng/i);
+  assert.match(html, /Place \/ Why Sheffield/i);
+  assert.match(html, /The wider project combines literature, interviews, observation and website-making/i);
+  assert.match(html, /long-term archiving/i);
   assert.match(html, /Daily interaction creates a bond between customers and staff/i);
   assert.match(html, /A heritage project can provide more context/i);
   assert.match(html, /Two anonymised semi-structured interviews/i);

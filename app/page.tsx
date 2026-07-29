@@ -253,6 +253,51 @@ export default function Home() {
               </p>
             </div>
           </div>
+          <div className="project-rationale" aria-label="Project rationale">
+            <article>
+              <span>Case / Why cha chaan teng</span>
+              <h3>Everyday life carries heritage</h3>
+              <p>
+                A cha chaan teng does more than provide food. It carries
+                everyday life, social memory, distinctive spatial practices
+                and cultural identity, making it a valuable case through which
+                to study everyday heritage.
+              </p>
+            </article>
+            <article>
+              <span>Place / Why Sheffield</span>
+              <h3>Culture travels and adapts</h3>
+              <p>
+                Sheffield provides an overseas context in which Hong Kong food
+                culture is circulated and adapted. Studying cha chaan teng
+                culture here makes it possible to observe how it is represented
+                and understood in Britain while supporting situated fieldwork.
+              </p>
+            </article>
+            <article>
+              <span>Purpose / For the public</span>
+              <h3>More than a place to eat</h3>
+              <p>
+                The site invites visitors to understand a cha chaan teng as
+                everyday culture with historical, memorial and identity value.
+                It also introduces the possibilities and limits of using a
+                website to preserve and promote this heritage.
+              </p>
+            </article>
+            <article>
+              <span>Research / Role of the site</span>
+              <h3>Practice and research object</h3>
+              <p>
+                The website is both the digital practice outcome and an object
+                of study within the master&apos;s dissertation. The wider
+                project combines literature, interviews, observation and
+                website-making to address the research question. This public
+                exhibition translates selected findings while supporting
+                reflection on digital preservation, promotion, sustainability
+                and long-term archiving.
+              </p>
+            </article>
+          </div>
           <blockquote className="research-question">
             <span>Research question</span>
             <p>Can a Digital Site Help Preserve and Promote Everyday Heritage?</p>
