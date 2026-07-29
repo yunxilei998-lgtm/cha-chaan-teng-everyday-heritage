@@ -5,6 +5,7 @@ const navigation = [
   ["Voices & Memory", "#voices-memory"],
   ["Digital Reflection", "#digital-reflection"],
   ["Method & Ethics", "#method-ethics"],
+  ["References", "#references"],
 ] as const;
 
 const lenses = [
@@ -118,6 +119,12 @@ export default function Home() {
               memories and identities connected to Hong Kong-style cafés. The
               project studies anonymous Sheffield contexts while asking what a
               website can preserve—and what must remain beyond the screen.
+            </p>
+            <p className="prototype-status">
+              <strong>Work in progress</strong>
+              Public research prototype. Interview findings and approved
+              anonymised extracts will be added after analysis and ethical
+              review.
             </p>
             <a className="text-link" href="#about">
               Explore the exhibition <span aria-hidden="true">↓</span>
@@ -463,10 +470,146 @@ export default function Home() {
           </div>
         </section>
 
+        <section
+          id="references"
+          className="references-section section-shell"
+          aria-labelledby="references-title"
+        >
+          <div className="section-index" aria-hidden="true">
+            06
+          </div>
+          <div className="section-heading">
+            <p className="eyebrow">Research record · References</p>
+            <h2 id="references-title">References</h2>
+          </div>
+          <div className="references-copy">
+            <p className="references-intro">
+              Selected sources informing the project&apos;s cultural,
+              methodological, ethical, accessibility, preservation and
+              sustainability contexts.
+            </p>
+            <ol className="reference-list">
+              <li>
+                García-Santiago, L., &amp; Olvera-Lobo, M.-D. (2020). How
+                accessibility guidelines are used in Spanish World Heritage
+                websites: An exploratory study.{" "}
+                <cite>Library Hi Tech, 39</cite>(1), 144–165.{" "}
+                <a
+                  href="https://doi.org/10.1108/LHT-05-2019-0113"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://doi.org/10.1108/LHT-05-2019-0113
+                </a>
+              </li>
+              <li>
+                Harrison, H., Birks, M., Franklin, R. C., &amp; Mills, J.
+                (2017). Case study research: Foundations and methodological
+                orientations.{" "}
+                <cite>
+                  Forum Qualitative Sozialforschung / Forum: Qualitative Social
+                  Research, 18
+                </cite>
+                (1), Article 19.{" "}
+                <a
+                  href="https://doi.org/10.17169/fqs-18.1.2655"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://doi.org/10.17169/fqs-18.1.2655
+                </a>
+              </li>
+              <li>
+                Kelpšienė, I. (2021). Participatory heritage on social
+                networking sites: The discussion of main theoretical concepts.{" "}
+                <cite>Information &amp; Media, 91</cite>, 100–119.{" "}
+                <a
+                  href="https://doi.org/10.15388/Im.2021.91.54"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://doi.org/10.15388/Im.2021.91.54
+                </a>
+              </li>
+              <li>
+                Leung, H. H., &amp; Lau, R. (2021). The potential of cultural
+                exchange under the Belt and Road Initiative: A case study of
+                Hong Kong style café (Cha Chaan Teng).{" "}
+                <cite>Asian Journal of Social Science, 49</cite>(4), 207–214.{" "}
+                <a
+                  href="https://doi.org/10.1016/j.ajss.2021.09.011"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://doi.org/10.1016/j.ajss.2021.09.011
+                </a>
+              </li>
+              <li>
+                Saunders, B., Kitzinger, J., &amp; Kitzinger, C. (2015).
+                Anonymising interview data: Challenges and compromise in
+                practice. <cite>Qualitative Research, 15</cite>(5), 616–632.{" "}
+                <a
+                  href="https://doi.org/10.1177/1468794114550439"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://doi.org/10.1177/1468794114550439
+                </a>
+              </li>
+              <li>
+                Sewell, A., &amp; Huang, X. (2026). The semiotic construction
+                of cha chaan teng tea cafés in Hong Kong: A geosemiotic and
+                historical perspective.{" "}
+                <cite>Linguistic Landscape: An International Journal, 12</cite>
+                (3), 269–298.{" "}
+                <a
+                  href="https://doi.org/10.1075/ll.25031.sew"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://doi.org/10.1075/ll.25031.sew
+                </a>
+              </li>
+              <li>
+                Sprout, B., &amp; Jordan, M. (2018). Distributed digital
+                preservation: Preserving Open Journal Systems content in the
+                PKP PN. <cite>Digital Library Perspectives, 34</cite>(4),
+                246–261.{" "}
+                <a
+                  href="https://doi.org/10.1108/DLP-11-2017-0043"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://doi.org/10.1108/DLP-11-2017-0043
+                </a>
+              </li>
+              <li>
+                World Wide Web Consortium. (2026, July 2).{" "}
+                <cite>Web sustainability guidelines (WSG)</cite> [W3C Group
+                Note Draft].{" "}
+                <a
+                  href="https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20260702/"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  https://www.w3.org/TR/2026/DNOTE-web-sustainability-guidelines-20260702/
+                </a>
+              </li>
+              <li>
+                Yin, R. K. (2018).{" "}
+                <cite>
+                  Case study research and applications: Design and methods
+                </cite>{" "}
+                (6th ed.). SAGE Publications.
+              </li>
+            </ol>
+          </div>
+        </section>
+
         <section className="closing-section">
           <div className="section-shell closing-grid">
             <div>
-              <p className="eyebrow">End record · 06</p>
+              <p className="eyebrow">End record · 07</p>
               <h2>Everyday heritage survives through use.</h2>
             </div>
             <div>
